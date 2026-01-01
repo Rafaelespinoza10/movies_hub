@@ -1,0 +1,15 @@
+export 'movies/movies_providers.dart';
+export 'movies/movies_repository_providers.dart';
+export 'movies/initial_loading_provider.dart';
+export 'movies/movies_slideshow_providers.dart';
+export 'movies/movie_information_provider.dart';
+export 'movies/movie_videos_provider.dart';
+export 'movies/similar_movies_provider.dart';
+export 'cast/actors_movie_provider.dart';
+export 'cast/actors_repository.dart';
+export 'theme/theme_provider.dart';
+export 'search/search_movies_provider.dart';
+export 'storage/local_storage_provider.dart';
+export 'storage/is_Favorite_movie_provider.dart';
+export 'discover/discover_providers.dart';
+export 'stadistics/stats_provider.dart';
